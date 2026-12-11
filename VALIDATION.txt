@@ -1,0 +1,61 @@
+OPTIMISED PORTFOLIO — 10 December 2026
+
+Loading and scrolling
+Before: four external, parser-blocking JavaScript libraries on every page,
+external Google Fonts CSS/fonts, a continuously rendered 3D scene, a perpetual
+cursor loop, badge frame updates, scroll-driven animation and delayed page links.
+After: one local deferred script per page, no external libraries, locally bundled
+variable fonts and icons, immediate native page links, static soft ambient
+background and event-driven UI updates. No loading overlay or artificial wait.
+Home script: 18,646 bytes uncompressed.
+All five page scripts combined: 58,452 bytes uncompressed.
+WebGL canvases: 1 to 0. External JavaScript dependencies per page: 4 to 0.
+Role rotation and badge auto-advance stop off-screen/inactive. Marquee and contact
+software motion pause off-screen or when the browser tab is hidden. No perpetual
+JavaScript animation-frame loop. Reading progress schedules frames only on scroll.
+
+Requested browser edits
+1. Removed the upper Based in Chennai, India label.
+2. Lime tools strip enlarged and tilted by 2 degrees.
+3. Removed the two illustrative LMS and Dashboard/Reporting cards; the four real
+   case studies remain.
+4. About stat updated to UI/UX & Product Designer, with a matching subtitle/icon.
+5. Added a decorative animated design canvas with Figma, Ps, Ai and Xd elements
+   beside Contact. Animation uses CSS transforms/opacity and runs only in view.
+
+Certificate and freelance refinements
+All 12 badge cards retained, with consistent card/image/title/issuer alignment.
+2020–2021 Freelance UI/UX & Graphic Designer experience and its three-point
+expanded description retained. Four portrait role labels retained.
+
+Browser validation
+PASS: All five pages at 360x800, 768x1024 and 1440x1000. Document width matched
+viewport width in all 15 checks; no broken loaded images or unrendered icons.
+PASS: 390px mobile Contact layout inspected; no horizontal overflow.
+PASS: Desktop enlarged/slanted strip, About stat and Contact illustration inspected.
+PASS: Software animation runs in view and is paused while its section is off-screen;
+marquee is paused when off-screen. Desktop and mobile states inspected.
+PASS: All six SIMS and nine TrainerHub screen selections, next-screen wrapping,
+platform modal open/close, all four PaySure and six Tickora tabs, concept modal
+open/close, return-to-Work navigation, portrait keyboard resize 100 to 105,
+actual resume download and badge forward control.
+PASS: Exactly 12 certificate cards; all measured 350px tall at desktop width.
+PASS: Sampled console checks reported no JavaScript errors.
+
+Static validation and packaging
+PASS: 96 static local links/anchors resolve. All local script, font and image
+references resolve; dynamic gallery and badge asset paths checked.
+PASS: Five local JavaScript bundles pass Node syntax checks. No duplicate IDs.
+PASS: All four case-study main content sections remain byte-for-byte unchanged.
+PASS: All 65 originally supplied asset files remain byte-for-byte unchanged.
+PASS: Two WOFF2 fonts and their SIL Open Font Licences are included locally.
+PASS: ZIP integrity verified after creation.
+
+Limits
+This identifies and removes clear loading/rendering costs. It is not a quantified
+real-device speed benchmark, Lighthouse audit or CPU/network-throttled test.
+Absolute speed still depends on device, browser and hosting. No full accessibility
+or Safari/Firefox audit performed. Reduced-motion and hidden-tab pause branches
+were reviewed; OS reduced motion was not emulated. No live deployment performed.
+The original CV PDF is included unchanged. JavaScript is needed for generated
+home content and galleries, but no external script/font services are required.
