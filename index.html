@@ -7,7 +7,7 @@
 <meta name="description" content="Gokulakrishnan M is a UI/UX and product designer in Chennai, designing web-based management platforms, dashboards and digital experiences.">
 <meta name="theme-color" content="#10120f">
 <meta property="og:title" content="Gokulakrishnan M — UI/UX &amp; Product Designer">
-<meta property="og:description" content="Web platforms, dashboards and digital experiences — SIMS, TrainerHub and more.">
+<meta property="og:description" content="Web platforms, mobile concepts and social campaigns for Ethnotech Academy and Buddha’s Skill Academy.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='15' y='15' width='70' height='70' rx='12' fill='%230d99ff'/%3E%3C/svg%3E">
 
 
@@ -113,8 +113,6 @@ footer{padding:3rem 0 calc(6rem + env(safe-area-inset-bottom,0px));border-top:1p
 .ttl{font-size:clamp(2.2rem,6.2vw,4.5rem);font-weight:800;letter-spacing:-.04em;margin:1.1rem 0 1rem;line-height:1}.ttl em{font-style:normal;color:var(--blue)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1rem;margin:2rem 0 0}.facts div{background:#fff;border:1px solid var(--line);border-radius:1.2rem;padding:1rem 1.2rem}.facts small{display:block;font:600 .72rem var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.facts b{font:700 1.05rem var(--display)}
 .cs-end{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
-
-.phone-link{display:inline-flex;align-items:center;gap:.55rem;white-space:nowrap}.phone-link svg{flex:none}.phone-link:hover{color:var(--blue)}
 </style>
 <style id="wow-theme">
 /* Gokul — independent designer / 2026. No build tools required. */
@@ -541,14 +539,20 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
 @media(max-width:700px){.cta{grid-template-columns:1fr}.design-motion{width:min(85%,300px);margin:1rem auto 2rem}.cta .mail{font-size:clamp(1.05rem,4.4vw,1.5rem)}.strip{padding:1.1rem 0}.strip div{font-size:1.1rem}header.nav,header.nav.sc{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(16,18,15,.98)}}
 @media(prefers-reduced-motion:reduce){.art-title,.software-tile,.art-cursor,.art-selection,.strip div{animation:none!important}.art-selection{opacity:.6}}
 </style>
-<script defer src="assets/js/index.js"></script>
+<script defer src="assets/js/index.js?v=8ec873a51a"></script>
+<link rel="stylesheet" href="assets/visual-design.css">
+<link rel="stylesheet" href="assets/art-dialog.css">
+<link rel="stylesheet" href="assets/home-highlights.css">
+<script defer src="assets/js/visual-design.js?v=4a261f5f54"></script>
+<link rel="stylesheet" href="assets/reels.css">
+<script defer src="assets/js/reels.js"></script>
 </head>
 <body data-project="index">
 <div class="scroll-progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 
 
-<header class="nav" id="nav"><div class="wrap"><a class="logo mag" href="#hero" aria-label="Gokulakrishnan M, back to top">gokul<span>.</span></a><nav class="nav-links" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a></nav><a class="btn sm mag" href="#contact">Let’s talk</a></div></header>
+<header class="nav" id="nav"><div class="wrap"><a class="logo mag" href="#hero" aria-label="Gokulakrishnan M, back to top">gokul<span>.</span></a><nav class="nav-links" aria-label="Main navigation"><a href="#work">Work</a><a href="visual-design.html">Visual Design</a><a href="#about">About</a><a href="#experience">Experience</a></nav><a class="btn sm mag" href="#contact">Let’s talk</a></div></header>
 
 <main id="main">
 <section id="hero">
@@ -566,7 +570,7 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
   <div class="sel" id="sel"><span class="lbl">DESIGNER / ENGINEER</span><i class="h tl"></i><i class="h tr"></i><i class="h bl"></i>
    <img src="assets/portrait.webp" width="720" height="1082" alt="Portrait of Gokulakrishnan M in a black blazer and white shirt" fetchpriority="high" draggable="false">
    <i class="h br" id="grab" tabindex="0" role="slider" aria-label="Resize portrait" aria-valuemin="70" aria-valuemax="115" aria-valuenow="100"></i>
-   <span class="chip3d c1">UI/UX Design</span><span class="chip3d c2">Figma &amp; Prototyping</span><span class="chip3d c3">Product Designer</span><span class="chip3d c4">Visual Design</span>
+   <span class="chip3d c1">UI/UX Design</span><span class="chip3d c2">Figma &amp; Prototyping</span><span class="chip3d c3">Product Designer</span><a class="chip3d c4" href="#social-highlights" aria-label="Visual Design, see social campaigns on this page">Visual Design <span aria-hidden="true">↓</span></a>
   </div>
   <span class="portrait-mark" aria-hidden="true">✳</span>
   <p class="cap">A little interaction. Drag the corner to resize.</p>
@@ -577,13 +581,80 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
 
 <div class="strip" aria-hidden="true"><div id="marq"></div></div>
 
-<section id="work"><div class="wrap"><div class="section-heading"><div><span class="tag"><i></i>Selected work</span><h2>Platforms I’ve <em>designed.</em></h2></div><p>Real platforms. Thoughtful concepts. A closer look at how I design.</p></div><div class="stack" id="stack"></div></div></section>
+<section id="work"><div class="wrap">
+<div id="social-highlights" role="region" aria-labelledby="poster-heading">
+ <div class="poster-header">
+  <span class="tag"><i></i>Visual design</span>
+  <h2 id="poster-heading">Posters <em>&amp; reels.</em></h2>
+  <a class="btn sm" href="visual-design.html#social-work">View all 20 works <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ </div>
+ <div class="home-posters" id="gallery">
+ <article class="poster" id="home-skills" data-kind="Information design">
+  <button type="button" class="home-poster" data-art="assets/visual/social/skills.jpg" data-caption="A periodic table of skills" aria-label="Enlarge A periodic table of skills, Information design for Ethnotech Academy" aria-haspopup="dialog" aria-controls="art-dialog">
+   <img src="assets/visual/social/thumbs/skills.jpg" width="576" height="720" alt="Nine blue tiles with symbols for AI, robotics and other technical skills, followed by a space for a campus." decoding="async" loading="lazy">
+   <span class="poster-legend"><span><b>Information design</b><span class="agency">Ethnotech Academy</span></span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg>
+   </span>
+  </button>
+  <p hidden>Nine skills become elements in a periodic table. A tenth tile asks where the reader’s campus fits, making the invitation part of the diagram.</p>
+  <a class="source" hidden href="https://www.instagram.com/ethnotech_academy/p/DgwYdq4SLVY/" target="_blank" rel="noopener noreferrer">View A periodic table of skills on Instagram</a>
+ </article>
+<article class="poster" id="home-registration" data-kind="Campaign typography">
+  <button type="button" class="home-poster" data-art="assets/visual/social/registration.jpg" data-caption="Java, Python &amp; Gen AI" aria-label="Enlarge Java, Python &amp; Gen AI, Bold typography for Buddha’s Skill Academy" aria-haspopup="dialog" aria-controls="art-dialog">
+   <img src="assets/visual/social/thumbs/registration.jpg" width="576" height="720" alt="Java, Python and Gen AI stacked in red, blue and navy type beside matching icons." decoding="async" loading="lazy">
+   <span class="poster-legend"><span><b>Bold typography</b><span class="agency">Buddha’s Skill Academy</span></span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg>
+   </span>
+  </button>
+  <p hidden>Red for Java, blue for Python. The same colours carry into the comparison guide so students can follow one course across posts.</p>
+  <a class="source" hidden href="https://www.instagram.com/buddhaskillacademy/p/Dg_iN0WlwwB/" target="_blank" rel="noopener noreferrer">View Java, Python &amp; Gen AI on Instagram</a>
+ </article>
+<article class="poster" id="home-campus" data-kind="Art direction">
+  <button type="button" class="home-poster" data-art="assets/visual/social/campus.jpg" data-caption="From campus to industry" aria-label="Enlarge From campus to industry, Art direction for Ethnotech Academy" aria-haspopup="dialog" aria-controls="art-dialog">
+   <img src="assets/visual/social/thumbs/campus.jpg" width="576" height="576" alt="A student stands between two paths marked Campus and Industry." decoding="async" loading="lazy">
+   <span class="poster-legend"><span><b>Art direction</b><span class="agency">Ethnotech Academy</span></span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg>
+   </span>
+  </button>
+  <p hidden>Two road signs frame a student at a crossroads. The image sets up the gap between earning a degree and building job skills.</p>
+  <a class="source" hidden href="https://www.instagram.com/ethnotech_academy/p/DgWivNfkoN2/" target="_blank" rel="noopener noreferrer">View From campus to industry on Instagram</a>
+ </article>
+<article class="poster" id="home-crash" data-kind="3D typography">
+  <button type="button" class="home-poster" data-art="assets/visual/social/crash.jpg" data-caption="One month of learning" aria-label="Enlarge One month of learning, 3D typography for Buddha’s Skill Academy" aria-haspopup="dialog" aria-controls="art-dialog">
+   <img src="assets/visual/social/thumbs/crash.jpg" width="576" height="576" alt="A dimensional red 1 with a laptop above two course options." decoding="async" loading="lazy">
+   <span class="poster-legend"><span><b>3D typography</b><span class="agency">Buddha’s Skill Academy</span></span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg>
+   </span>
+  </button>
+  <p hidden>The oversized numeral doubles as a stand for the laptop, tying the one-month duration to the subject of the course.</p>
+  <a class="source" hidden href="https://www.instagram.com/buddhaskillacademy/p/Dgjr0oKFcqs/" target="_blank" rel="noopener noreferrer">View One month of learning on Instagram</a>
+ </article>
+ </div>
+ <div class="campaign-picks" role="group" aria-label="More posters and video reels">
+ <a class="reel-link home-reel" data-brand="ethnotech" data-reel="diwali" data-title="Festival of lights" data-studio="Ethnotech Academy" href="assets/visual/reels/diwali.mp4" aria-label="Play Festival of lights, Ethnotech Academy, 0:17" aria-haspopup="dialog" aria-controls="reel-dialog"><span class="film-frame"><img src="assets/visual/reels/diwali.jpg" width="460" height="817" alt="" loading="lazy" decoding="async"><span class="film-clock"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4a1 1 0 0 1 1.52-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20z"/></svg> 0:17</span></span>
+  <span class="poster-legend"><span><b>Diwali reel</b><span class="agency">Ethnotech Academy</span></span></span></a>
+ <article class="poster square" data-brand="ethnotech" data-kind="Festival campaign" id="home-diwali">
+  <button type="button" class="home-poster" data-art="assets/visual/social/diwali.jpg" data-caption="Diwali in the lab" aria-label="Enlarge Diwali in the lab" aria-haspopup="dialog" aria-controls="art-dialog"><img src="assets/visual/social/thumbs/diwali.jpg" width="576" height="576" alt="A gold diya flame frames students coding, working with a robotic arm and using a VR headset." decoding="async" loading="lazy"><span class="poster-legend"><span><b>Diwali</b><span class="agency">Ethnotech Academy</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg></span></button>
+  <p hidden>A lamp flame doubles as a frame for four scenes of students at work. Gold accents connect the greeting to the photographs.</p>
+ </article>
+ <article class="poster square" data-brand="ethnotech" data-kind="Carousel cover" id="home-automation">
+  <button type="button" class="home-poster" data-art="assets/visual/social/automation.jpg" data-caption="Robotic automation" aria-label="Enlarge Robotic automation" aria-haspopup="dialog" aria-controls="art-dialog"><img src="assets/visual/social/thumbs/automation.jpg" width="576" height="576" alt="A violet robotic arm beside stacked white and purple lettering on a black background." decoding="async" loading="lazy"><span class="poster-legend"><span><b>Robotics</b><span class="agency">Ethnotech Academy</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg></span></button>
+  <p hidden>The tight headline leaves space for a full robotic arm. Violet type and a trail of light echo the reflections on its joints.</p>
+ </article>
+ <article class="poster square" data-brand="ethnotech" data-kind="Information design" id="home-ai-roadmap">
+  <button type="button" class="home-poster" data-art="assets/visual/social/ai-roadmap.jpg" data-caption="AI career roadmap" aria-label="Enlarge AI career roadmap" aria-haspopup="dialog" aria-controls="art-dialog"><img src="assets/visual/social/thumbs/ai-roadmap.jpg" width="576" height="576" alt="An illustrated road links eight numbered steps from a student’s first lessons to a career in AI." decoding="async" loading="lazy"><span class="poster-legend"><span><b>AI roadmap</b><span class="agency">Ethnotech Academy</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg></span></button>
+  <p hidden>A winding road turns eight milestones into a reading path. The shift from blue to green marks progress through the course.</p>
+ </article>
+ <a class="reel-link home-reel" data-brand="buddha" data-reel="first-break" data-title="The first break" data-studio="Buddha’s Skill Academy" href="assets/visual/reels/first-break.mp4" aria-label="Play The first break, Buddha’s Skill Academy, 0:40" aria-haspopup="dialog" aria-controls="reel-dialog"><span class="film-frame"><img src="assets/visual/reels/first-break.jpg" width="460" height="817" alt="" loading="lazy" decoding="async"><span class="film-clock"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4a1 1 0 0 1 1.52-.86l13 8a1 1 0 0 1 0 1.72l-13 8A1 1 0 0 1 6 20z"/></svg> 0:40</span></span>
+  <span class="poster-legend"><span><b>Career reel</b><span class="agency">Buddha’s Skill Academy</span></span></span></a>
+ </div>
+</div>
+<div class="section-heading"><div><span class="tag"><i></i>Portfolio</span><h2>Selected <em>projects.</em></h2></div><p>Live web platforms, mobile concepts and print design.<br><a class="work-shortcut" href="visual-design.html">Explore Visual Design <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></p></div><div class="stack" id="stack"></div></div></section>
 
 <section id="about"><div class="wrap about">
  <div><span class="tag"><i></i>About</span><h2>Built on <em>engineering,</em> shaped by design.</h2>
   <p class="reveal">UI/UX and visual designer at <b>Ethnotech Academic Solutions since 2021</b>, working across web-based management platforms, interface design, dashboards, corporate communication and design training.</p>
-  <p class="reveal">I combine <b>Figma and Adobe Creative Cloud</b> skills with a <b>Mechanical Engineering</b> background and 3D design knowledge.</p>
-  <p class="reveal"><a class="phone-link" href="tel:+918778860293" aria-label="Call +91 87788 60293"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.79a2 2 0 0 1-.45 2.11L8.09 9.89a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.89.34 1.83.58 2.79.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 87788 60293</span></a></p></div>
+  <p class="reveal">I combine <b>Figma and Adobe Creative Cloud</b> skills with a <b>Mechanical Engineering</b> background and 3D design knowledge.</p></div>
  <div class="cubes" id="stats"></div>
 </div></section>
 
@@ -612,10 +683,29 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
 </div></div></section>
 </main>
 
+<dialog id="reel-dialog" aria-labelledby="reel-title">
+ <div class="reel-bar">
+  <div><span id="reel-studio"></span><h3 id="reel-title">Campaign reel</h3></div>
+  <button id="reel-close" type="button" aria-label="Close video" autofocus><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+ </div>
+ <video id="reel-player" controls playsinline preload="none" aria-labelledby="reel-title"></video>
+ <a id="reel-fallback" hidden target="_blank" rel="noopener">Open video in a new tab ↗</a>
+</dialog>
+<dialog id="art-dialog" aria-labelledby="art-caption">
+ <div class="lightbox">
+  <div class="bar"><span id="art-count" aria-live="polite"></span><button type="button" id="art-close" aria-label="Close preview" autofocus><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <div class="stage"><img id="art-image" alt=""></div>
+  <div class="context"><span class="eyebrow" id="category"></span><h3 id="art-caption" aria-live="polite"></h3><span id="client"></span><p id="art-note"></p>
+   <div class="art-links"><a id="art-original" target="_blank" rel="noopener">Open full image <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a id="art-source" target="_blank" rel="noopener noreferrer">Instagram post <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+  </div>
+  <div class="paging"><button id="art-prev" type="button" aria-label="Previous design"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H4m7-7-7 7 7 7"/></svg> Previous</button><button id="art-next" type="button" aria-label="Next design">Next <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+ </div>
+</dialog>
+
 <footer><div class="wrap"><div class="fgrid">
  <div><a class="logo" href="#hero">gokul<span>.</span></a><p style="color:var(--muted);max-width:32ch;margin:.6rem 0 0">UI/UX &amp; product designer — platforms, dashboards and digital experiences.</p></div>
- <div><h4>Pages</h4><ul><li><a href="#hero">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="sims.html">SIMS case study</a></li><li><a href="trainerhub.html">TrainerHub case study</a></li><li><a href="paysure.html">PaySure case study</a></li><li><a href="tickora.html">tickora case study</a></li></ul></div>
- <div><h4>Info</h4><ul><li><a href="#contact">Contact</a></li><li><a href="assets/Gokulakrishnan_M_UIUX_CV.pdf" download>Résumé (PDF)</a></li><li><a href="mailto:gokulkrish4400@gmail.com">Email</a></li><li><a class="phone-link" href="tel:+918778860293" aria-label="Call +91 87788 60293"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.79a2 2 0 0 1-.45 2.11L8.09 9.89a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.89.34 1.83.58 2.79.7A2 2 0 0 1 22 16.92z"/></svg><span>+91 87788 60293</span></a></li></ul></div>
+ <div><h4>Pages</h4><ul><li><a href="#hero">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="sims.html">SIMS case study</a></li><li><a href="trainerhub.html">TrainerHub case study</a></li><li><a href="paysure.html">PaySure case study</a></li><li><a href="tickora.html">tickora case study</a></li><li><a href="visual-design.html">Visual Design</a></li></ul></div>
+ <div><h4>Info</h4><ul><li><a href="#contact">Contact</a></li><li><a href="assets/Gokulakrishnan_M_UIUX_CV.pdf" download>Résumé (PDF)</a></li><li><a href="mailto:gokulkrish4400@gmail.com">Email</a></li></ul></div>
 </div><div class="fb"><span>© <span id="yr">2026</span> Gokulakrishnan M</span><a href="#hero" class="mag">Back to top ↑</a></div></div></footer>
 
 <nav class="dock" id="dock" aria-label="Quick navigation">
