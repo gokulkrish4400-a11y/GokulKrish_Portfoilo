@@ -37,7 +37,9 @@ Open `index.html` to view the portfolio locally. The six HTML files and
 - Retained aligned certificate cards, the 2020–2021 freelance experience and
   its expanded description, plus all four role labels around the portrait.
 
-All original supplied assets, including the résumé, are included unchanged.
-The CV PDF itself has not been edited. The site works without external font or
-script downloads. External project and mail links naturally require their own
+The [one-page résumé](assets/Gokulakrishnan_M_UIUX_CV.pdf) links to the live
+portfolio, case studies and visual design galleries. The homepage and visual
+design page both offer the same download.
+
+The site works without external font or script downloads. External project and mail links naturally require their own
 services. The earlier performance checks are recorded in `VALIDATION.txt`.
