@@ -37,9 +37,10 @@ Open `index.html` to view the portfolio locally. The six HTML files and
 - Retained aligned certificate cards, the 2020–2021 freelance experience and
   its expanded description, plus all four role labels around the portrait.
 
-The [one-page résumé](assets/Gokulakrishnan_M_UIUX_CV.pdf) links to the live
-portfolio, case studies and visual design galleries. The homepage and visual
-design page both offer the same download.
+The [résumé and design samples](assets/Gokulakrishnan_M_UIUX_CV.pdf) include
+a one-page career summary and a second page showing work on SIMS, TrainerHub,
+the tickora concept and a social campaign. Both pages link to the portfolio.
+The homepage and visual design gallery offer the same PDF.
 
 The site works without external font or script downloads. External project and mail links naturally require their own
 services. The earlier performance checks are recorded in `VALIDATION.txt`.
