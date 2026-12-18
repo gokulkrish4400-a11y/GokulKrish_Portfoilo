@@ -538,6 +538,15 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
 @media(max-width:1000px){.cta{gap:1.5rem;grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr)}.cta .mail{font-size:1.2rem}.software-tile{width:52px;height:52px}.design-toolbar{font-size:.55rem}}
 @media(max-width:700px){.cta{grid-template-columns:1fr}.design-motion{width:min(85%,300px);margin:1rem auto 2rem}.cta .mail{font-size:clamp(1.05rem,4.4vw,1.5rem)}.strip{padding:1.1rem 0}.strip div{font-size:1.1rem}header.nav,header.nav.sc{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(16,18,15,.98)}}
 @media(prefers-reduced-motion:reduce){.art-title,.software-tile,.art-cursor,.art-selection,.strip div{animation:none!important}.art-selection{opacity:.6}}
+/* Leave space above the fixed shortcut bar on shorter laptop screens. */
+@media (min-width: 861px) and (max-height: 820px) {
+  #hero { padding-top: clamp(6.5rem, 14.5vh, 7.45rem); }
+  #hero .hero-topline { margin-bottom: 1.2rem; }
+  #hero .hero-copy { padding: .5rem 0; }
+  #hero .hero-name { margin-bottom: 1.25rem; }
+  #hero .hero-cta { margin-top: 1.35rem; }
+  #hero .canvas { max-width: min(430px, 54vh); }
+}
 </style>
 <script defer src="assets/js/index.js?v=8ec873a51a"></script>
 <link rel="stylesheet" href="assets/visual-design.css">
@@ -546,8 +555,6 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
 <script defer src="assets/js/visual-design.js?v=4a261f5f54"></script>
 <link rel="stylesheet" href="assets/reels.css">
 <script defer src="assets/js/reels.js"></script>
-<link rel="stylesheet" href="assets/resume-options.css">
-<script defer src="assets/js/resume-options.js"></script>
 </head>
 <body data-project="index">
 <div class="scroll-progress" aria-hidden="true"></div>
@@ -566,7 +573,7 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
   <h2 class="art-title">Complexity,<br>made <em>clear.</em></h2>
   <p class="hero-role">a <b id="typed">UI/UX Designer</b></p>
   <p class="lede">I turn business requirements into structured screens, practical workflows and clear visual layouts.</p>
-  <div class="hero-cta"><a class="btn solid mag" href="#work">Explore my work</a><a class="btn mag" href="#resume-options" data-resume-open>Download résumé <i data-lucide="download"></i></a></div>
+  <div class="hero-cta"><a class="btn solid mag" href="#work">Explore my work</a><a class="btn mag" href="assets/Gokulakrishnan_M_Premium_Designer_Resume.pdf" download>Download résumé <i data-lucide="download"></i></a></div>
  </div>
  <div class="canvas" id="canvas">
   <div class="sel" id="sel"><span class="lbl">DESIGNER / ENGINEER</span><i class="h tl"></i><i class="h tr"></i><i class="h bl"></i>
@@ -704,26 +711,10 @@ html[data-page-active] .design-motion[data-in-view] .software-tile,html[data-pag
  </div>
 </dialog>
 
-<div id="resume-options" role="group" aria-labelledby="resume-heading">
-  <div class="cv-top">
-    <h2 id="resume-heading">Download résumé<span aria-hidden="true">.</span></h2>
-    <button type="button" class="cv-dismiss" aria-label="Close résumé choices" hidden><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-  </div>
-  <a class="cv-file" href="assets/Gokulakrishnan_M_One_Page_Resume.pdf" download="Gokulakrishnan_M_One_Page_Resume.pdf">
-    <span class="cv-symbol"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM13 2v7h7M8 10h1M8 14h8M8 18h6"/></svg></span>
-    <span class="cv-info"><strong>One-page résumé</strong><span>Experience, skills and education</span><small>PDF · 1 page · 46 KB</small></span>
-    <span class="cv-download"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></span>
-  </a>
-  <a class="cv-file" href="assets/Gokulakrishnan_M_UIUX_CV.pdf" download="Gokulakrishnan_M_Resume_and_Design_Work.pdf">
-    <span class="cv-symbol"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V5a2 2 0 0 1 2-2h13"/><rect x="6" y="7" width="16" height="14" rx="2"/><circle cx="11" cy="12" r="1.4"/><path d="m8 21 8-8 6 6"/></svg></span>
-    <span class="cv-info"><strong>Résumé with design portfolio</strong><span>UI screens and campaign designs</span><small>PDF · 2 pages · 1.1 MB</small></span>
-    <span class="cv-download"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></span>
-  </a>
-</div>
 <footer><div class="wrap"><div class="fgrid">
  <div><a class="logo" href="#hero">gokul<span>.</span></a><p style="color:var(--muted);max-width:32ch;margin:.6rem 0 0">UI/UX &amp; product designer — platforms, dashboards and digital experiences.</p></div>
  <div><h4>Pages</h4><ul><li><a href="#hero">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="sims.html">SIMS case study</a></li><li><a href="trainerhub.html">TrainerHub case study</a></li><li><a href="paysure.html">PaySure case study</a></li><li><a href="tickora.html">tickora case study</a></li><li><a href="visual-design.html">Visual Design</a></li></ul></div>
- <div><h4>Info</h4><ul><li><a href="#contact">Contact</a></li><li><a href="#resume-options" data-resume-open>Download résumé</a></li><li><a href="mailto:gokulkrish4400@gmail.com">Email</a></li></ul></div>
+ <div><h4>Info</h4><ul><li><a href="#contact">Contact</a></li><li><a href="assets/Gokulakrishnan_M_Premium_Designer_Resume.pdf" download>Download résumé</a></li><li><a href="mailto:gokulkrish4400@gmail.com">Email</a></li></ul></div>
 </div><div class="fb"><span>© <span id="yr">2026</span> Gokulakrishnan M</span><a href="#hero" class="mag">Back to top ↑</a></div></div></footer>
 
 <nav class="dock" id="dock" aria-label="Quick navigation">

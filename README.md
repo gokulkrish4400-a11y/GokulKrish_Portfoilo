@@ -37,14 +37,10 @@ Open `index.html` to view the portfolio locally. The six HTML files and
 - Retained aligned certificate cards, the 2020–2021 freelance experience and
   its expanded description, plus all four role labels around the portrait.
 
-## Résumé downloads
+## Résumé
 
-The homepage and Visual Design page both offer two PDFs.
-
-- [One-page résumé](assets/Gokulakrishnan_M_One_Page_Resume.pdf) covers experience, projects, skills and education.
-- [Résumé with design portfolio](assets/Gokulakrishnan_M_UIUX_CV.pdf) adds a page of UI screens and campaign designs.
-
-Both files are available directly in the page if JavaScript is disabled.
+The homepage and Visual Design page link directly to
+[Gokulakrishnan M’s résumé](assets/Gokulakrishnan_M_Premium_Designer_Resume.pdf) (PDF, 2 pages).
 
 The site works without external font or script downloads. External project and mail links naturally require their own
 services. The earlier performance checks are recorded in `VALIDATION.txt`.
